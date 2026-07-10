@@ -1,0 +1,9 @@
+Task 8 - Sales Dashboard Insights
+
+1. Technology generated the highest sales among all product categories, making it the best-performing category.
+
+2. The West region recorded the highest overall sales, indicating strong market performance.
+
+3. Monthly sales show an increasing trend over time, suggesting consistent business growth.
+
+4. Office Supplies contributed the lowest sales compared to Technology and Furniture, indicating an opportunity for improvement through better marketing and inventory planning.
